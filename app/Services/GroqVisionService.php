@@ -60,7 +60,7 @@ PROMPT;
             ->post(rtrim(config('services.groq.base_url'), '/').'/chat/completions', [
                 'model' => $model,
                 'temperature' => 0.2,
-                'max_completion_tokens' => 1800,
+                'max_completion_tokens' => 900,
                 'messages' => [
                     ['role' => 'system', 'content' => self::SYSTEM_PROMPT],
                     ['role' => 'user', 'content' => [
